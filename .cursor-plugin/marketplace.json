@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Unity plugins for coding agents, packaging Unity CLI control and Unity domain knowledge as agent skills.",
-    "version": "0.1.10-beta"
+    "version": "0.1.11-beta"
   },
   "plugins": [
     {

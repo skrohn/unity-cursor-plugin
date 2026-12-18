@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/Unity-Technologies/unity-agent-plugin",
   "ref": "main",
-  "commit": "fa46de8591a2e9be4be75de54fb1fe7ca0e8f802",
-  "version": "0.1.10-beta"
+  "commit": "2eabc0e2ec0e6d70efad1712125170c4383f1568",
+  "version": "0.1.11-beta"
 }
