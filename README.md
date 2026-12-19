@@ -1,6 +1,6 @@
 # Unity Plugin for Cursor
 
-Unity plugin for Cursor (`v0.1.11-beta`), hosted at [`skrohn/unity-cursor-plugin`](https://github.com/skrohn/unity-cursor-plugin) and packaged from upstream [`Unity-Technologies/unity-agent-plugin`](https://github.com/Unity-Technologies/unity-agent-plugin) (`v0.1.11-beta`), providing Unity CLI Editor control and curated domain skills for Unity development.
+Unity plugin for Cursor (`v0.1.12-beta`), hosted at [`skrohn/unity-cursor-plugin`](https://github.com/skrohn/unity-cursor-plugin) and packaged from upstream [`Unity-Technologies/unity-agent-plugin`](https://github.com/Unity-Technologies/unity-agent-plugin) (`v0.1.12-beta`), providing Unity CLI Editor control and curated domain skills for Unity development.
 
 ## What This Plugin Provides
 
@@ -24,7 +24,7 @@ This plugin is installed locally at:
 To load it in Cursor IDE:
 
 1. Run **Developer: Reload Window** from the Command Palette.
-2. Open **Cursor Settings / Customize → Plugins** and verify **Unity** (`0.1.11-beta`) appears as enabled.
+2. Open **Cursor Settings / Customize → Plugins** and verify **Unity** (`0.1.12-beta`) appears as enabled.
 3. On Cursor Enterprise teams, make sure **Allow Local Plugin Imports** is enabled in your organization settings; otherwise Cursor skips local plugins under `~/.cursor/plugins/local/`.
 
 ### Cursor Agent CLI
